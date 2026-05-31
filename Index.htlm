@@ -1,0 +1,396 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Je sommes plusieurs - Pierre Bayard</title>
+    <!-- Tailwind CSS pour un design fluide et responsive -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts : Playfair Display (académique) et Lora (corps de texte littéraire) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <!-- FontAwesome pour des icônes élégantes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Lora', serif;
+            background-color: #f7f4eb; /* Fond crème chaleureux style papier ancien */
+            color: #2b2621; /* Anthracite très foncé */
+        }
+        h1, h2, h3, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .slide {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.4s ease-in-out;
+        }
+        .slide.active {
+            display: flex;
+            opacity: 1;
+        }
+        /* Sélection de texte assortie au thème */
+        ::selection {
+            background-color: #d4c5b3;
+            color: #1a1613;
+        }
+    </style>
+</head>
+<body class="h-screen w-screen overflow-hidden flex flex-col justify-between select-none">
+
+    <!-- Barre supérieure de statut académique -->
+    <header class="w-full px-8 py-4 flex justify-between items-center border-b border-[#e2dcd0] text-xs uppercase tracking-widest text-[#8c7a6b] font-semibold bg-[#fcfaf2]">
+        <span>Présentation Orale • Pierre Bayard</span>
+        <span id="slide-index">Slide 1 / 6</span>
+    </header>
+
+    <!-- Zone principale des diapositives -->
+    <main class="flex-grow flex items-center justify-center px-4 md:px-12 lg:px-24">
+        
+        <!-- ================= DIAPO 1: ACCUEIL / TITRE ================= -->
+        <section id="slide-1" class="slide active flex-col items-center justify-center text-center max-w-4xl mx-auto h-full py-12">
+            <span class="text-xs md:text-sm uppercase tracking-widest text-[#a1887f] font-bold mb-4 block">Exposé de Français • Analyse d'Essai</span>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-[#3e2723] mb-6 leading-tight">
+                Je sommes plusieurs
+            </h1>
+            <div class="w-24 h-0.5 bg-[#8d6e63] my-6 mx-auto"></div>
+            <p class="text-xl md:text-2xl italic text-[#5d4037] mb-8 max-w-2xl">
+                « Sur les personnalités multiples »
+            </p>
+            <p class="text-md text-[#795548] tracking-wide">
+                Une relecture de <span class="font-semibold italic">Jekyll & Hyde</span> par <span class="font-semibold">Pierre Bayard</span>
+            </p>
+        </section>
+
+        <!-- ================= DIAPO 2: STEVENSON & L'INTUITION ================= -->
+        <section id="slide-2" class="slide flex-col justify-center max-w-5xl mx-auto w-full h-full py-6">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                <!-- Colonne Biographie d'époque -->
+                <div class="md:col-span-5 flex flex-col justify-center p-6 bg-[#f3ede0] rounded-lg border border-[#e5dec9]">
+                    <div class="w-16 h-16 bg-[#8d6e63] rounded-full flex items-center justify-center text-white mb-4 text-2xl font-serif">
+                        RLS
+                    </div>
+                    <h3 class="text-2xl font-bold text-[#3e2723] mb-2">Robert Louis Stevenson</h3>
+                    <p class="text-sm text-[#7d6b5d] italic mb-4">1850 - 1894 • Écrivain écossais</p>
+                    <p class="text-sm text-[#5d4037] leading-relaxed">
+                        Voyageur infatigable à la santé fragile, il est profondément marqué par l'hypocrisie morale de la haute société victorienne.
+                    </p>
+                </div>
+                <!-- Colonne Théorie -->
+                <div class="md:col-span-7 space-y-6">
+                    <span class="text-xs uppercase tracking-widest text-[#a1887f] font-bold">I. L'Ancrage Littéraire</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#3e2723]">L'Intuition de la Dualité</h2>
+                    <ul class="space-y-4 text-base md:text-lg text-[#4e342e]">
+                        <li class="flex items-start">
+                            <span class="text-[#8d6e63] mr-3 font-bold">•</span>
+                            <span><strong>L'œuvre phare :</strong> <em>L'Étrange Cas du docteur Jekyll et de M. Hyde</em> (1886).</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#8d6e63] mr-3 font-bold">•</span>
+                            <span><strong>Une libération chimique :</strong> Le Dr Jekyll invente une potion pour séparer son Moi bourgeois de ses désirs inavouables.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#8d6e63] mr-3 font-bold">•</span>
+                            <span><strong>L'apport de Bayard :</strong> Stevenson comprend, avant les scientifiques, que l'identité unifiée est un masque social fictif.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= DIAPO 3: FREUD & L'UNITÉ DU SUJET ================= -->
+        <section id="slide-3" class="slide flex-col justify-center max-w-5xl mx-auto w-full h-full py-6">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                <!-- Colonne Théorie -->
+                <div class="md:col-span-7 space-y-6 order-2 md:order-1">
+                    <span class="text-xs uppercase tracking-widest text-[#a1887f] font-bold">II. Le Modèle Scientifique Classique</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#3e2723]">Sigmund Freud</h2>
+                    <ul class="space-y-4 text-base md:text-lg text-[#4e342e]">
+                        <li class="flex items-start">
+                            <span class="text-[#8d6e63] mr-3 font-bold">•</span>
+                            <span><strong>L'appareil psychique :</strong> Une structure divisée en trois instances en conflit permanent (<strong>Moi</strong>, <strong>Ça</strong>, <strong>Surmoi</strong>).</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#8d6e63] mr-3 font-bold">•</span>
+                            <span><strong>Le refoulement :</strong> Hyde est l'incarnation même du Ça (les pulsions sauvages) refoulé par la censure du Surmoi.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#8d6e63] mr-3 font-bold">•</span>
+                            <span><strong>La limite freudienne :</strong> Bien que divisé, le sujet reste fondamentalement <strong>unique et unitaire</strong> dans sa souffrance.</span>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Colonne Schéma psychique -->
+                <div class="md:col-span-5 flex flex-col justify-center p-6 bg-[#f3ede0] rounded-lg border border-[#e5dec9] order-1 md:order-2">
+                    <h3 class="text-xl font-bold text-[#3e2723] mb-4 text-center">La Seconde Topique (1923)</h3>
+                    <div class="space-y-3">
+                        <div class="bg-[#e9e1d1] p-3 rounded border border-[#d4c5b3] text-xs text-center font-semibold">
+                            LE MOI (Arbitre Conscient / Jekyll)
+                        </div>
+                        <div class="bg-[#dfd4be] p-3 rounded border border-[#c4b39b] text-xs text-center italic">
+                            LE SURMOI (Morale / Censure)
+                        </div>
+                        <div class="bg-[#3e2723] text-white p-3 rounded text-xs text-center font-bold">
+                            LE ÇA (Pulsions Inconscientes / Hyde)
+                        </div>
+                    </div>
+                    <p class="text-[11px] text-center italic text-[#7d6b5d] mt-4">Sigmund Freud (1856 - 1939) • Fondateur de la psychanalyse</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= DIAPO 4: PIERRE BAYARD & LA COLOCATION ================= -->
+        <section id="slide-4" class="slide flex-col justify-center max-w-5xl mx-auto w-full h-full py-6">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                <!-- Colonne Présentation Bayard -->
+                <div class="md:col-span-5 flex flex-col justify-center p-6 bg-[#3e2723] text-[#f7f4eb] rounded-lg border border-[#5d4037]">
+                    <div class="w-16 h-16 bg-[#11caa0] rounded-full flex items-center justify-center text-white mb-4 text-2xl">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-[#f7f4eb] mb-2">Pierre Bayard</h3>
+                    <p class="text-sm text-[#d7ccc8] italic mb-4">Né en 1954 • Psychanalyste & Universitaire</p>
+                    <p class="text-sm text-[#e0d4d0] leading-relaxed">
+                        Professeur émérite à Paris 8, théoricien de la « critique interventionniste », adepte des relectures paradoxales et libératrices.
+                    </p>
+                </div>
+                <!-- Colonne Théorie -->
+                <div class="md:col-span-7 space-y-6">
+                    <span class="text-xs uppercase tracking-widest text-[#a1887f] font-bold">III. La Rupture Théorique</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#3e2723]">La Colocation du "Je"</h2>
+                    <ul class="space-y-4 text-base md:text-lg text-[#4e342e]">
+                        <li class="flex items-start">
+                            <span class="text-[#8d6e63] mr-3 font-bold">•</span>
+                            <span><strong>L'illusion de l'Un :</strong> Vouloir maintenir un sujet unique et cohérent à tout prix est une contrainte fatigante.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#8d6e63] mr-3 font-bold">•</span>
+                            <span><strong>Des colocataires réels :</strong> Jekyll et Hyde ne sont pas des facettes, mais deux individus distincts se partageant le même corps.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#8d6e63] mr-3 font-bold">•</span>
+                            <span><strong>Généralisation du TDI :</strong> Le Trouble Dissociatif de l'Identité n'est pas une anomalie, c'est le fonctionnement normal de chacun.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= DIAPO 5: MON POINT DE VUE PERSONNEL ================= -->
+        <section id="slide-5" class="slide flex-col justify-center max-w-5xl mx-auto w-full h-full py-6">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                <!-- Colonne Mon Point de Vue -->
+                <div class="md:col-span-7 space-y-6">
+                    <span class="text-xs uppercase tracking-widest text-[#a1887f] font-bold">IV. Perspective & Réflexion</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#3e2723]">Mon Point de Vue : L'Identité comme Espace de Liberté</h2>
+                    <ul class="space-y-4 text-base md:text-lg text-[#4e342e]">
+                        <li class="flex items-start">
+                            <span class="text-[#8d6e63] mr-3 font-bold">•</span>
+                            <span><strong>La fin de l'auto-jugement :</strong> Cette théorie permet de relâcher la pression. Nos contradictions ne sont pas des échecs ou des hypocrisies, mais la richesse de notre colocation intérieure.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#8d6e63] mr-3 font-bold">•</span>
+                            <span><strong>Une éthique de l'indulgence :</strong> Accepter d'être plusieurs, c'est s'offrir un regard plus doux sur soi-même et sur les autres, facilitant la cohabitation humaine.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#8d6e63] mr-3 font-bold">•</span>
+                            <span><strong>Une libération créative :</strong> À l'image de Pessoa ou d'Anaïs Nin, la pluralité assumée est une force créatrice majeure, et non une pathologie.</span>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Colonne Illustration/Méditation -->
+                <div class="md:col-span-5 flex flex-col justify-center p-6 bg-[#f3ede0] rounded-lg border border-[#e5dec9] text-center">
+                    <div class="w-16 h-16 bg-[#8d6e63] rounded-full flex items-center justify-center text-white mb-4 mx-auto text-2xl">
+                        <i class="fa-solid fa-feather-pointed"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#3e2723] mb-2">Penser sa multiplicité</h3>
+                    <p class="text-sm text-[#5d4037] italic leading-relaxed">
+                        « Nous ne sommes pas des blocs monolithiques, mais des confédérations d'idées, d'envies et de visages. S'accepter multiple, c'est s'accepter libre. »
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= DIAPO 6: CONCLUSION & COMPARATIF ================= -->
+        <section id="slide-6" class="slide flex-col justify-center max-w-5xl mx-auto w-full h-full py-6">
+            <div class="text-center mb-6">
+                <span class="text-xs uppercase tracking-widest text-[#a1887f] font-bold">Synthèse Finale</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-[#3e2723] mt-1">Vers un Apaisement Social</h2>
+            </div>
+            
+            <!-- Tableau comparatif stylisé -->
+            <div class="overflow-hidden bg-[#f3ede0] rounded-lg border border-[#e5dec9] mb-6">
+                <table class="min-w-full text-sm">
+                    <thead>
+                        <tr class="bg-[#e9e1d1] border-b border-[#e5dec9] text-[#3e2723] uppercase text-xs tracking-wider font-semibold">
+                            <th class="py-3.5 px-4 text-left">Dimension</th>
+                            <th class="py-3.5 px-4 text-left">Modèle de Freud (Unité)</th>
+                            <th class="py-3.5 px-4 text-left">Modèle de Bayard (Colocation)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-[#e5dec9] text-[#4e342e]">
+                        <tr>
+                            <td class="py-3.5 px-4 font-semibold">Structure de l'Esprit</td>
+                            <td class="py-3.5 px-4">Unité en conflit permanent</td>
+                            <td class="py-3.5 px-4">Pluralité d'identités distinctes</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3.5 px-4 font-semibold">La Culpabilité</td>
+                            <td class="py-3.5 px-4">Lourde, centralisée sur le Moi</td>
+                            <td class="py-3.5 px-4">Atténuée, répartie entre locataires</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3.5 px-4 font-semibold">Finalité de l'Individu</td>
+                            <td class="py-3.5 px-4">Se guérir en s'unifiant</td>
+                            <td class="py-3.5 px-4">Faire vivre sa confédération intérieure</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="text-center">
+                <p class="text-md md:text-lg italic text-[#5d4037] max-w-2xl mx-auto mb-4">
+                    « Cesser de chercher une unité absolue pour enfin accepter la confédération humaine qui vit en chacun de nous. »
+                </p>
+                <div class="w-12 h-0.5 bg-[#8d6e63] mx-auto"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Commandes de navigation inférieures -->
+    <footer class="w-full px-8 py-4 border-t border-[#e2dcd0] flex justify-between items-center bg-[#fcfaf2]">
+        <!-- Bouton Précédent -->
+        <button id="prev-btn" class="px-5 py-2 bg-[#f3ede0] hover:bg-[#e9e1d1] text-[#3e2723] font-medium rounded border border-[#d4c5b3] transition duration-200 text-sm disabled:opacity-50 disabled:cursor-not-allowed">
+            <i class="fa-solid fa-arrow-left mr-2"></i> Précédent
+        </button>
+        
+        <!-- Points de progression cliquables -->
+        <div class="flex space-x-2.5" id="dots-container">
+            <!-- Les points sont générés dynamiquement par JavaScript -->
+        </div>
+
+        <!-- Bouton Suivant -->
+        <button id="next-btn" class="px-5 py-2 bg-[#3e2723] hover:bg-[#5d4037] text-white font-medium rounded transition duration-200 text-sm disabled:opacity-50 disabled:cursor-not-allowed">
+            Suivant <i class="fa-solid fa-arrow-right ml-2"></i>
+        </button>
+    </footer>
+
+    <!-- Barre de progression continue tout en bas -->
+    <div class="w-full h-1.5 bg-[#e5dec9]">
+        <div id="progress-bar" class="h-full bg-[#8d6e63] transition-all duration-300" style="width: 16.66%;"></div>
+    </div>
+
+    <!-- Script JS interactif de gestion des diapositives -->
+    <script>
+        const totalSlides = 6;
+        let currentSlide = 1;
+
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const slideIndex = document.getElementById('slide-index');
+        const progressBar = document.getElementById('progress-bar');
+        const dotsContainer = document.getElementById('dots-container');
+
+        // Générer dynamiquement les points de navigation interactifs
+        for (let i = 1; i <= totalSlides; i++) {
+            const dot = document.createElement('button');
+            dot.className = `w-2.5 h-2.5 rounded-full transition-all duration-200 ${i === 1 ? 'bg-[#8d6e63] scale-125' : 'bg-[#d4c5b3] hover:bg-[#a1887f]'}`;
+            dot.addEventListener('click', () => goToSlide(i));
+            dotsContainer.appendChild(dot);
+        }
+
+        const dots = dotsContainer.children;
+
+        function updateSlideUI() {
+            // Masquer toutes les diaporamas
+            for (let i = 1; i <= totalSlides; i++) {
+                document.getElementById(`slide-${i}`).classList.remove('active');
+            }
+            // Afficher la diapositive active
+            document.getElementById(`slide-${currentSlide}`).classList.add('active');
+
+            // Mettre à jour l'index
+            slideIndex.textContent = `Slide ${currentSlide} / ${totalSlides}`;
+
+            // Calculer et appliquer le pourcentage de la barre de progression
+            const percent = (currentSlide / totalSlides) * 100;
+            progressBar.style.width = `${percent}%`;
+
+            // Configurer l'état d'activation des boutons
+            prevBtn.disabled = currentSlide === 1;
+            nextBtn.disabled = currentSlide === totalSlides;
+
+            // Mettre à jour l'état visuel du point de navigation actif
+            for (let i = 0; i < totalSlides; i++) {
+                if (i === currentSlide - 1) {
+                    dots[i].className = 'w-2.5 h-2.5 rounded-full bg-[#8d6e63] scale-125 transition-all duration-200';
+                } else {
+                    dots[i].className = 'w-2.5 h-2.5 rounded-full bg-[#d4c5b3] hover:bg-[#a1887f] transition-all duration-200';
+                }
+            }
+        }
+
+        function goToSlide(n) {
+            currentSlide = n;
+            updateSlideUI();
+        }
+
+        function nextSlide() {
+            if (currentSlide < totalSlides) {
+                currentSlide++;
+                updateSlideUI();
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlide > 1) {
+                currentSlide--;
+                updateSlideUI();
+            }
+        }
+
+        // Événements de clic
+        prevBtn.addEventListener('click', prevSlide);
+        nextBtn.addEventListener('click', nextSlide);
+
+        // Raccourcis clavier (Flèches gauche/droite et barre d'espace)
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === 'Space') {
+                nextSlide();
+            } else if (e.key === 'ArrowLeft') {
+                prevSlide();
+            }
+        });
+
+        // Gestions des balayages (swipe tactile) pour tablettes et smartphones
+        let touchstartX = 0;
+        let touchendX = 0;
+        
+        function checkDirection() {
+            if (touchendX < touchstartX - 50) {
+                nextSlide(); // Balayage vers la gauche -> Diapo suivante
+            }
+            if (touchendX > touchstartX + 50) {
+                prevSlide(); // Balayage vers la droite -> Diapo précédente
+            }
+        }
+
+        document.addEventListener('touchstart', e => {
+            touchstartX = e.changedTouches[0].screenX;
+        });
+
+        document.addEventListener('touchend', e => {
+            touchendX = e.changedTouches[0].screenX;
+            checkDirection();
+        });
+
+        // Lancement initial de l'interface
+        updateSlideUI();
+    </script>
+</body>
+</html>
+
+```
